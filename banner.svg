@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-label="Hi, I'm Ashok Raj — Final-Year Student, Aspiring Web and Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#082f49"/>
+      <stop offset="1" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1500" height="500" fill="url(#bg)"/>
+  <circle cx="1240" cy="70" r="210" fill="#0284c7" opacity="0.28" filter="url(#soft)"/>
+  <circle cx="180" cy="470" r="190" fill="#2563eb" opacity="0.22" filter="url(#soft)"/>
+
+  <!-- circuit lines -->
+  <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.45">
+    <path d="M0 430 H240 L300 370 H520"/>
+    <path d="M80 500 V410 L150 340 H330"/>
+    <path d="M1050 0 V90 L1120 160 H1500"/>
+    <path d="M1180 500 V390 L1260 310 H1500"/>
+    <path d="M900 40 H1040 L1100 100"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="240" cy="430" r="5"/><circle cx="520" cy="370" r="5"/>
+    <circle cx="150" cy="340" r="5"/><circle cx="1120" cy="160" r="5"/>
+    <circle cx="1260" cy="310" r="5"/><circle cx="1100" cy="100" r="5"/>
+  </g>
+
+  <!-- code brackets -->
+  <text x="90" y="150" font-family="Consolas, monospace" font-size="110" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.55">&lt;/&gt;</text>
+  <text x="650" y="120" font-family="Consolas, monospace" font-size="34" fill="#38bdf8" opacity="0.7">{ ; }</text>
+  <text x="60" y="390" font-family="Consolas, monospace" font-size="26" fill="#38bdf8" opacity="0.55">const developer = true;</text>
+
+  <!-- headline -->
+  <text x="110" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">Hi, I’m Ashok Raj</text>
+  <rect x="114" y="282" width="300" height="5" rx="3" fill="url(#glow)"/>
+  <text x="110" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="29" fill="#bae6fd">Final-Year Student | Aspiring Web &amp; Full-Stack Developer</text>
+
+  <!-- laptop -->
+  <g transform="translate(930 105)">
+    <rect x="0" y="0" width="470" height="300" rx="18" fill="#020617" stroke="#38bdf8" stroke-width="3"/>
+    <rect x="18" y="18" width="434" height="264" rx="10" fill="#082f49"/>
+    <circle cx="42" cy="42" r="7" fill="#38bdf8"/>
+    <circle cx="68" cy="42" r="7" fill="#60a5fa"/>
+    <circle cx="94" cy="42" r="7" fill="#93c5fd"/>
+    <text x="130" y="50" font-family="Consolas, monospace" font-size="19" fill="#bae6fd">App.jsx</text>
+    <g font-family="Consolas, monospace" font-size="21">
+      <text x="42" y="105" fill="#7dd3fc">import React from 'react';</text>
+      <text x="42" y="140" fill="#e0f2fe">function App() {</text>
+      <text x="70" y="175" fill="#bae6fd">return (</text>
+      <text x="98" y="210" fill="#ffffff">&lt;h1&gt;Hello, World!&lt;/h1&gt;</text>
+      <text x="70" y="245" fill="#bae6fd">);</text>
+      <text x="42" y="278" fill="#e0f2fe">}</text>
+    </g>
+    <path d="M-35 318 H505 L545 355 H-75 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+
+  <!-- floating badges -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+    <rect x="1360" y="80" width="86" height="54" rx="14" fill="#0c4a6e" stroke="#38bdf8"/>
+    <text x="1403" y="116" fill="#ffffff">JS</text>
+    <rect x="1360" y="160" width="86" height="54" rx="14" fill="#0c4a6e" stroke="#38bdf8"/>
+    <text x="1403" y="196" fill="#ffffff">&lt;/&gt;</text>
+    <rect x="1360" y="240" width="86" height="54" rx="14" fill="#0c4a6e" stroke="#38bdf8"/>
+    <text x="1403" y="276" fill="#ffffff">Git</text>
+  </g>
+</svg>
