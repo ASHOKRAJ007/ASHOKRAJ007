@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%2C%20I%27m%20Ashok%20Raj%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Final-Year%20Student%20%7C%20Aspiring%20Web%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=18" alt="Ashok Raj banner" />
+<img src="banner.svg" alt="Ashok Raj — dark blue tech banner" width="100%" />
 
 ### 🚀 Building clean, responsive and colourful web experiences
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=620&lines=Seeking+my+first+remote+internship;Web+%2F+Full-Stack+Development;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;Always+learning%2C+always+building" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Seeking+my+first+remote+internship;Web+%2F+Full-Stack+Development;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;Always+learning%2C+always+building" alt="Typing introduction" />
 
 <br/>
 
@@ -98,6 +98,5 @@ A website project built with **HTML**, focused on page structure and layout.
 
 ### ⭐ Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" alt="Footer banner" />
 
 </div>
